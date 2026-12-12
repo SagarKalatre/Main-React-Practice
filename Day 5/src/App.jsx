@@ -3,13 +3,24 @@ import heroImg from './assets/hero.png'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import './App.css'
+import Task1_Login from './Group1_Basic_Forms_and_Dashboard/Task1_Login'
+import Task2_Registration from './Group1_Basic_Forms_and_Dashboard/Task2_Registration'
+import Task3_AdminDashboard from './Group1_Basic_Forms_and_Dashboard/Task3_AdminDashboard'
+import Task4_StudentList from './Group1_Basic_Forms_and_Dashboard/Task4_StudentList'
+import Task5_ProductListing from './Group1_Basic_Forms_and_Dashboard/Task5_ProductListing'
 
 function App() {
   const [count, setCount] = useState(0)
 
   return (
     <>
-      <section id="center">
+
+    <Task1_Login/>
+    <Task2_Registration/>
+    <Task3_AdminDashboard/>
+    <Task4_StudentList/>
+    <Task5_ProductListing/>
+      {/* <section id="center">
         <div className="hero">
           <img src={heroImg} className="base" width="170" height="179" alt="" />
           <img src={reactLogo} className="framework" alt="React logo" />
@@ -114,7 +125,7 @@ function App() {
       </section>
 
       <div className="ticks"></div>
-      <section id="spacer"></section>
+      <section id="spacer"></section> */}
     </>
   )
 }
